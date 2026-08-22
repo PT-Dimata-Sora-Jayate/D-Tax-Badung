@@ -25,6 +25,8 @@
 
 ## Setup Netbeans
 
+**PATH pos.xml : src/java/com/dimata/example_pos.xml**
+
 1. Tambahkan Tomcat pada bagian server
 2. Tambahkan Java pada Java Platform
 3. Buat Project Baru dengan memilih Java Web dan Web Application with Existing Sources
