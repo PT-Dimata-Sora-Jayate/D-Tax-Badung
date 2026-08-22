@@ -3,6 +3,8 @@
 - [PROJECT CONFIG](#project-config)
 - [SETUP NETBEANS](#setup-netbeans)
 - [DATABASE](#database)
+- [DEPLOYMENT](#deployment)
+- [BACKUP](#backup)
 
 ---
 
@@ -43,3 +45,16 @@
 Database sendiri merupakan milik dari BPKPD/BAKEUDA/Pemerintah Daerah. Dikarenakan data yang bersifat confidental dan sensitif, hingga saat repository ini diupdate/dibuat tidak diberikan kewenangan dan akses untuk melakukan dump baik struktur maupun data dari database yang digunakan oleh D-Tax
 
 ---
+
+## Deployment
+
+1. Lakukan proses Build pada Netbeans
+2. Melakukan copy terhadap folder web/ pada direktori project/build/ source code project 
+3. Melakukan paste pada direktori tomcat tepatnya pada folder webapps/
+4. Rename kembali folder tersebut dengan nama sistem (dtaxintegration atau nama lainnya).
+
+---
+
+## Backup
+
+**Jika sewaktu-waktu terdapat kendala pada proses pull github pada repository ini, sudah disiapkan backup berupa zip pada folder Serah Terima Galang pada One Drive Dimata / Google Drive Dimata.**
