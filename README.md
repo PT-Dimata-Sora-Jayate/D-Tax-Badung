@@ -13,15 +13,15 @@
 **Spesifikasi terkait Java dan Tomcat harus berpasangan**
 
 **Spesifikasi Pertama**
-*Java : jdk1.8.xx
-*Tomcat : apche-tomcat-6.0.53
+* Java : jdk1.8.xx
+* Tomcat : apche-tomcat-6.0.53
 
 **Spesifikasi Kedua**
-*Java : jdk1.7.xx atau jdk1.6.xx
-*Tomcat : apche-tomcat-6.0.30
+* Java : jdk1.7.xx atau jdk1.6.xx
+* Tomcat : apche-tomcat-6.0.30
 
-**Spesifikasi Database
-*Database : Oracle SQL
+**Spesifikasi Database**
+* Database : Oracle SQL
 
 ---
 
